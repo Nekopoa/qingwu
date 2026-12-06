@@ -67,3 +67,5 @@
 - 场景图：`art/02/scene.png`
 - 细节特写：`art/03/details.png`
 - 表情差分（6 格）：`art/03/expressions.png`
+- Q 版正面 / 侧面 / 背面：`art/04/chibi-front.png`、`art/04/chibi-side.png`、`art/04/chibi-back.png`
+- Q 版表情（6 格）：`art/04/chibi-expressions.png`
